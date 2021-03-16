@@ -1,5 +1,3 @@
-# Renewing release certificates
-
 AppStore release certificates and provisioning profiles are only valid for a year, therefore the must be renewed every year. There is no automatic Continues Delivery configured so the renewal has to be done manually.
 
 ## Remove old certificate and provisioning profiles
