@@ -44,6 +44,6 @@ Repeat the same and create another certificate, but in step 2. choose `Grades No
 5. Click `Grades` target and under `Signing` -> `Provisioning Profile` import the new certificate `Grades - AppStore`.
 6. Click `GradesNotificationExtension` target and import the certificate for the notification extension with the same process.
 7. Increase minor app version in `General` tab for both `Grades` and `GradesNotificationExtension` targets, commit and push the changes.
-8. Archive the app, upload it to App Store Connect and publish a new version.
+8. [Release a new app version](https://github.com/jstorm31/grades-ios/wiki/Release)
 
 
