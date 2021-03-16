@@ -35,5 +35,15 @@ AppStore release certificates and provisioning profiles are only valid for a yea
 
 Repeat the same and create another certificate, but in step 2. choose `Grades Notification Extension`
 
-## Add new provisioning profiles to the app
+## Add new provisioning profiles to the app in XCode
+
+1. Open the Grades project in XCode
+2. Select `Release` scheme at the top of XCode
+3. Click on project root in file navigator on the left
+4. Select `Signing & Capabilities`
+5. Click `Grades` target and under `Signing` -> `Provisioning Profile` import the new certificate `Grades - AppStore`.
+6. Click `GradesNotificationExtension` target and import the certificate for the notification extension with the same process.
+7. Increase minor app version in `General` tab for both `Grades` and `GradesNotificationExtension` targets, commit and push the changes.
+8. Archive the app, upload it to App Store Connect and publish a new version.
+
 
