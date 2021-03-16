@@ -46,4 +46,6 @@ Repeat the same and create another certificate, but in step 2. choose `Grades No
 7. Increase minor app version in `General` tab for both `Grades` and `GradesNotificationExtension` targets, commit and push the changes.
 8. [Release a new app version](https://github.com/jstorm31/grades-ios/wiki/Release)
 
+![](https://github.com/jstorm31/grades-ios/blob/master/provisioning.png)
+
 
