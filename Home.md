@@ -1,1 +1,1 @@
-Welcome to the grades-ios wiki!
+* [Renewing release certificates](https://github.com/jstorm31/grades-ios/wiki/Renewing-release-certificates)
